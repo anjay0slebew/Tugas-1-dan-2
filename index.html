@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+ <html>
+ <head>
+ <title>Form login</title>
+ </head>
+ <body>
+ 
+ <h1>Formulir Pendaftaran Siswa nyar</h1>
+ 
+ <form action="proses.php" method="POST" enctype="multipart/form-data">
+ <label for="nama">Nama Lengkap:</label><br>
+ <input type="text" id="nama" name="nama" required><br><br>
+ 
+ <label for="gmail">Email:</label><br>
+ <input type="gmail" id="gmail" name="gmail" required><br><br>
+ 
+ <label for="password">Password:</label><br>
+ <input type="password" id="password" name="password" required><br><br>
+ 
+ <label>Jenis Kelamin:</label><br>
+ <input type="radio" name="gender" value="Laki-laki" required> Laki-laki
+ <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+ 
+ <label>Hobi:</label><br>
+ <input type="checkbox" name="hobi" value="tidur"> tidur
+ <input type="checkbox" name="hobi" value="gaming"> gaming
+ <input type="checkbox" name="hobi" value="nonton anime"> nonton anime<br><br>
+ 
+ <label for="kelas">Pilih Kelas:</label><br>
+ <select name="kelas" id="kelas" required>
+ <option value="">--Pilih Kelas--</option>
+ <option value="XI RPL 1">XI RPL 1</option>
+ <option value="XI RPL 2">XI RPL 2</option>
+ </select><br><br>
+
+ <label for="foto">Upload Foto:</label><br>
+ <input type="file" name="foto" accept="image/*"><br><br>
+ 
+ <label for="alamat">Alamat:</label><br>
+ <textarea name="alamat" id="alamat" rows="4" cols="40"
+required></textarea><br>
+ 
+ <input type="submit" value="Kirim">
+ <h2> DESKRIPSI</h2>
+ <blockquote> kalau lupa ngisi gay</blockquote>
+ </form>
+
+ </body>
+ </html>
